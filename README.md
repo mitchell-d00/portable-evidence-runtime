@@ -100,7 +100,7 @@ portable-evidence-runtime/
 - Some browsers impose security or file-access restrictions; the optional browser probe records behavior instead of declaring universal compatibility.
 - No controlled independent comparison against a hosted workspace or remote model has been run. The paper specifies that study but does not fabricate results.
 
-**Research status:** Public prototype preprint, not peer reviewed or independently validated. See [the publication review](core-papers/Validation_and_Publication_Review.md) for evidence and remaining work. No reuse license has been selected for the code or manuscript.
+**Research status:** Public prototype preprint, not peer reviewed or independently validated. See [the publication review](core-papers/Validation_and_Publication_Review.md) for evidence and remaining work. Original project material is available under MIT; retained artifacts and third-party notices keep their documented terms.
 
 The automated Chromium trial ran the identical HTML in memory because managed browser policy blocked direct `file://` navigation. Fresh-context export/import passed; physical cross-device and direct-file compatibility remain unverified.
 
