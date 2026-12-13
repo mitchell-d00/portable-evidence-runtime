@@ -1,5 +1,7 @@
 # Portable Evidence Runtime
 
+**[Open the live browser site](https://mitchell-d00.github.io/portable-evidence-runtime/)**
+
 **Memory + rules + verification + software, in a portable local package.**
 
 Research by **Mitchell D. McPhetridge** · 11 November 2026
@@ -103,3 +105,7 @@ portable-evidence-runtime/
 The automated Chromium trial ran the identical HTML in memory because managed browser policy blocked direct `file://` navigation. Fresh-context export/import passed; physical cross-device and direct-file compatibility remain unverified.
 
 The strict browser requires an expected root to support an answer. The Python and JavaScript APIs and CLI also allow unanchored inspection; omitting `--expected-root` checks internal consistency only. A declared `human` origin is metadata, not authenticated authorship.
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
