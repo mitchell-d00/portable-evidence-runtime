@@ -1,5 +1,8 @@
 # Portable Evidence Runtime
 
+[28 December evidence crosswalk](https://github.com/mitchell-d00/B-Tests/blob/c1d5e4df736dac8085cecd1656e5fadbb0625f9e/docs/research/native-growth-20261228/README.md) links this MIT project to the dated MPLPB/Nabu research record and current stress replay. This repository keeps its own implementation, formats and qualification scope.
+The crosswalk records the November 10 MPLPB source pin and the November 11 public-repository account; it does not substitute repository creation time for a first coding timestamp.
+
 **[Open the live browser site](https://mitchell-d00.github.io/portable-evidence-runtime/)**
 
 **Memory + rules + verification + software, in a portable local package.**
